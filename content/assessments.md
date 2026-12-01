@@ -45,7 +45,8 @@ Have fun with this assignment, and GOOD LUCK.
 
 </details>
 
-## Assignment 3 (40%): Project Assignment (2 options) {: #project}
+## Assignment 3 (40%): Project Assignment (2 options) 
+{: #project}
 
 <details class="topic" markdown="1">
 <summary id="option-a">OPTION A: Designing a Learning Module</summary>
