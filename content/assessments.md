@@ -6,7 +6,6 @@ nav_order: 2
 
 # Assessments
 
-## Assignments and Grading
 
 See the [Content]({{ '/content/content.html' | relative_url }}) page for full details, readings and instructions for Intellectual Productions.
 
@@ -50,7 +49,7 @@ Have fun with this assignment, and GOOD LUCK.
 ## Project Assignment (40%): 2 options {#project}
 
 <details class="topic" markdown="1">
-<summary id="option-a">OPTION A</summary>
+<summary id="option-a">OPTION A: Designing a Learning Module</summary>
 
 Option A for the major assignment for this course, broken into several parts, will involve working **in groups** and using GenAI to devise a learning module that is centered around a specific subject and learner cohort. You will decide which subject and target user you wish to develop this module for, and which GenAI tool(s) you will use to assist in design and development. As your group navigates this activity, describe your use of GenAI tools with reference to accuracy and reliability, potential biases, ethical and pedagogical implications. The final submission will consist of a 'proof of concept' for the designed learning module.
 
