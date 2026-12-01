@@ -14,18 +14,18 @@ See the [Content]({{ '/content/content.html' | relative_url }}) page for full de
 <details class="topic" markdown="1">
 <summary id="option-a">Complete 5 of 10 topics, including IPs 1, 2 and 10</summary>
 
-| IP  |  Topic                                                                            | Required?       |
-| --- | --------------------------------------------------------------------------------- | ----------------|
-|  1  |  AI Biases and Blind Spots (Topic 1)                                              | Required        |
-|  2  |  Develop a heuristic (Topic 2)                                                    | Required        |
-|  3  |  6 slides with speaker notes (Topic 3)                                            | Optional        |
-|  4  |  2 short precis (Topic 4)                                                         | Optional        |
-|  5  |  Mind-mapping AI policy/guidelines (Topic 5)                                      | Optional        |
-|  6  |  Work with a GenAI tool to create a counterfactual or futures scenario (Topic 6)  | Optional        |
-|  7  |  Power, Politics, and Ecologies (Topic 7)                                         | Optional        |
-|  8  |  Conscious and Feeling Machines (Topic 8)                                         | Optional        |
-|  9  |  GenAI, Information worlds, (post) truth, and p(doom) (Topic 9)                   | Optional        |
-|  10 |  3-2-1 of these readings + 2 bridging sentences (Topic 10)                        | Required        |
+| IP  |  Topic                                                                      | Required?       |
+| --- | --------------------------------------------------------------------------  | ----------------|
+|  1  |  AI Biases and Blind Spots                                                  | Required        |
+|  2  |  Develop a heuristic                                                        | Required        |
+|  3  |  6 slides with speaker notes                                                | Optional        |
+|  4  |  2 short precis                                                             | Optional        |
+|  5  |  Mind-mapping AI policy/guidelines                                          | Optional        |
+|  6  |  Work with a GenAI tool to create a counterfactual or futures scenario      | Optional        |
+|  7  |  Power, Politics, and Ecologies                                             | Optional        |
+|  8  |  Conscious and Feeling Machines                                             | Optional        |
+|  9  |  GenAI, Information worlds, (post) truth, and p(doom)                       | Optional        |
+|  10 |  3-2-1 of these readings + 2 bridging sentences                             | Required        |
 
 </details>
 
