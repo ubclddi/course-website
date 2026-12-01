@@ -7,10 +7,9 @@ nav_order: 2
 # Assessments
 
 
-See the [Content]({{ '/content/content.html' | relative_url }}) page for full details, readings and instructions for Intellectual Productions.
-
 ## Assignment 1: Intellectual Productions (40%) 
 
+Expand the accordion to see the list of IPs. Visit the [Content]({{ '/content/content.html' | relative_url }}) page for full details, readings and instructions for wach Intellectual Production.
 <details class="topic" markdown="1">
 <summary id="option-a">Complete 5 of 10 topics, including IPs 1, 2 and 10</summary>
 
