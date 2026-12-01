@@ -10,27 +10,26 @@ nav_order: 2
 
 See the [Content]({{ '/content/content.html' | relative_url }}) page for full details, readings and instructions for Intellectual Productions.
 
+## Assignment 1: Intellectual Productions (40%) 
+
+<details class="topic" markdown="1">
+<summary id="option-a">Complete 5 of 10 topics, including IPs 1, 2 and 10</summary>
+
 | Assignment                                                                                         | Required?                                          |
 | -------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| Intellectual Productions (40%)                                                                     | Complete 5 of 10 topics, including IPs 1, 2 and 10 |
+|                                                                    |  |
 | &nbsp;&nbsp;IP 1: AI Biases and Blind Spots (Topic 1)                                              | Required                                           |
 | &nbsp;&nbsp;IP 2: Develop a heuristic (Topic 2)                                                    | Required                                           |
-| &nbsp;&nbsp;IP 3: 6 slides with speaker notes (Topic 3)                                            |                                                    |
-| &nbsp;&nbsp;IP 4: 2 short precis (Topic 4)                                                         |                                                    |
-| &nbsp;&nbsp;IP 5: Mind-mapping AI policy/guidelines (Topic 5)                                      |                                                    |
-| &nbsp;&nbsp;IP 6: Work with a GenAI tool to create a counterfactual or futures scenario (Topic 6)  |                                                    |
-| &nbsp;&nbsp;IP 7: Power, Politics, and Ecologies (Topic 7)                                         |                                                    |
-| &nbsp;&nbsp;IP 8: Conscious and Feeling Machines (Topic 8)                                         |                                                    |
-| &nbsp;&nbsp;IP 9: GenAI, Information worlds, (post) truth, and p(doom) (Topic 9)                   |                                                    |
+| &nbsp;&nbsp;IP 3: 6 slides with speaker notes (Topic 3)                                            | Optional                                                   |
+| &nbsp;&nbsp;IP 4: 2 short precis (Topic 4)                                                         | Optional                                                    |
+| &nbsp;&nbsp;IP 5: Mind-mapping AI policy/guidelines (Topic 5)                                      | Optional                                                    |
+| &nbsp;&nbsp;IP 6: Work with a GenAI tool to create a counterfactual or futures scenario (Topic 6)  | Optional                                                   |
+| &nbsp;&nbsp;IP 7: Power, Politics, and Ecologies (Topic 7)                                         | Optional                                                    |
+| &nbsp;&nbsp;IP 8: Conscious and Feeling Machines (Topic 8)                                         | Optional                                                  |
+| &nbsp;&nbsp;IP 9: GenAI, Information worlds, (post) truth, and p(doom) (Topic 9)                   | Optional                                                   |
 | &nbsp;&nbsp;IP 10: 3-2-1 of these readings + 2 bridging sentences (Topic 10)                       | Required                                           |
-| Close reading & comparative analysis task (20%) (Assignment 2)                                     | Required                                           |
-| Project Work, option A or B (40%)                                                                  | Required: choose Option A or Option B: Refusal     |
-| &nbsp;&nbsp;Part 1a: Group formation or working independently (by end of week 3)                   | Required                                           |
-| &nbsp;&nbsp;Part 1b (5%): Selection of GenAI tools (A) / Scope and Rationale (B)                   | Required                                           |
-| &nbsp;&nbsp;Part 2 (10%): Proposal                                                                 | Required                                           |
-| &nbsp;&nbsp;Parts 3 and 4 (25%): Synchronous presentation (5%) and proof of concept artifact (20%) | Required                                           |
-| &nbsp;&nbsp;Part 5 (5%): Heuristic (A) / Individual Self-reflection (B)                            | Required                                           |
-| Total (100%)                                                                                       |                                                    |
+
+</details>
 
 ## Assignment 2 (20%)
 
