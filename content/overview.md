@@ -35,7 +35,8 @@ All readings are either available on the course web blog via a direct link, loca
 
 ## Course Instructor
 
-**Samuel McCready **
+**Samuel McCready** 
+
 Email: samuel.mccready@ubc.ca
 
 ---
